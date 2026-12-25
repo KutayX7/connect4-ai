@@ -1,0 +1,25 @@
+[ep   500/6000] eps=0.082 self-play B/R/D=288/209/3 avg_len=15.4 loss=0.0262 replay=7704 grad_steps=6707 elapsed=3.7s
+  eval ep 500: vs random: 93W-7L-0D (score 93.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=46.5%  <-- new best (saved in memory)
+[ep  1000/6000] eps=0.050 self-play B/R/D=263/237/0 avg_len=14.4 loss=0.0179 replay=14923 grad_steps=13926 elapsed=7.8s
+  eval ep 1000: vs random: 92W-8L-0D (score 92.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=46.0%
+[ep  1500/6000] eps=0.050 self-play B/R/D=332/168/0 avg_len=16.4 loss=0.0183 replay=23117 grad_steps=22120 elapsed=12.3s
+  eval ep 1500: vs random: 93W-7L-0D (score 93.0%) | vs minimax:1: 50W-50L-0D (score 50.0%) | mean=71.5%  <-- new best (saved in memory)
+[ep  2000/6000] eps=0.050 self-play B/R/D=368/132/0 avg_len=15.3 loss=0.0183 replay=30757 grad_steps=29760 elapsed=16.4s
+  eval ep 2000: vs random: 93W-7L-0D (score 93.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=46.5%
+[ep  2500/6000] eps=0.050 self-play B/R/D=277/223/0 avg_len=18.2 loss=0.0180 replay=39840 grad_steps=38843 elapsed=21.5s
+  eval ep 2500: vs random: 91W-9L-0D (score 91.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=45.5%
+[ep  3000/6000] eps=0.050 self-play B/R/D=263/237/0 avg_len=19.4 loss=0.0181 replay=49565 grad_steps=48568 elapsed=26.9s
+  eval ep 3000: vs random: 94W-6L-0D (score 94.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=47.0%
+[ep  3500/6000] eps=0.050 self-play B/R/D=295/205/0 avg_len=19.6 loss=0.0181 replay=59358 grad_steps=58361 elapsed=32.2s
+  eval ep 3500: vs random: 92W-8L-0D (score 92.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=46.0%
+[ep  4000/6000] eps=0.050 self-play B/R/D=290/208/2 avg_len=19.2 loss=0.0185 replay=68954 grad_steps=67957 elapsed=37.5s
+  eval ep 4000: vs random: 95W-5L-0D (score 95.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=47.5%
+[ep  4500/6000] eps=0.050 self-play B/R/D=281/219/0 avg_len=19.5 loss=0.0188 replay=78695 grad_steps=77698 elapsed=42.8s
+  eval ep 4500: vs random: 97W-3L-0D (score 97.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=48.5%
+[ep  5000/6000] eps=0.050 self-play B/R/D=313/187/0 avg_len=18.9 loss=0.0188 replay=88122 grad_steps=87125 elapsed=47.9s
+  eval ep 5000: vs random: 95W-5L-0D (score 95.0%) | vs minimax:1: 50W-50L-0D (score 50.0%) | mean=72.5%  <-- new best (saved in memory)
+[ep  5500/6000] eps=0.050 self-play B/R/D=325/173/2 avg_len=19.2 loss=0.0190 replay=97717 grad_steps=96720 elapsed=53.1s
+  eval ep 5500: vs random: 98W-2L-0D (score 98.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=49.0%
+[ep  6000/6000] eps=0.050 self-play B/R/D=310/190/0 avg_len=18.8 loss=0.0190 replay=100000 grad_steps=106102 elapsed=58.0s
+  eval ep 6000: vs random: 96W-4L-0D (score 96.0%) | vs minimax:1: 0W-100L-0D (score 0.0%) | mean=48.0%
+Training done in 58.1s; restored best snapshot from episode 5000 (mean eval score 72.5%, grad_steps=106102).

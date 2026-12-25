@@ -1,0 +1,119 @@
+{
+  "contenders": [
+    "Random",
+    "AlphaBeta-1",
+    "AlphaBeta-2",
+    "AlphaBeta-3",
+    "DQN"
+  ],
+  "games_per_pair": 100,
+  "scores": [
+    [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.02
+    ],
+    [
+      1.0,
+      0.5,
+      0.25,
+      0.0,
+      0.5
+    ],
+    [
+      1.0,
+      0.75,
+      0.5,
+      0.75,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    [
+      0.98,
+      0.5,
+      0.0,
+      0.0,
+      0.5
+    ]
+  ],
+  "details": {
+    "Random vs AlphaBeta-1": {
+      "games": 100,
+      "wins": 0,
+      "losses": 100,
+      "draws": 0,
+      "score_first": 0.0
+    },
+    "Random vs AlphaBeta-2": {
+      "games": 100,
+      "wins": 0,
+      "losses": 100,
+      "draws": 0,
+      "score_first": 0.0
+    },
+    "Random vs AlphaBeta-3": {
+      "games": 100,
+      "wins": 0,
+      "losses": 100,
+      "draws": 0,
+      "score_first": 0.0
+    },
+    "Random vs DQN": {
+      "games": 100,
+      "wins": 2,
+      "losses": 98,
+      "draws": 0,
+      "score_first": 0.02
+    },
+    "AlphaBeta-1 vs AlphaBeta-2": {
+      "games": 100,
+      "wins": 0,
+      "losses": 50,
+      "draws": 50,
+      "score_first": 0.25
+    },
+    "AlphaBeta-1 vs AlphaBeta-3": {
+      "games": 100,
+      "wins": 0,
+      "losses": 100,
+      "draws": 0,
+      "score_first": 0.0
+    },
+    "AlphaBeta-1 vs DQN": {
+      "games": 100,
+      "wins": 50,
+      "losses": 50,
+      "draws": 0,
+      "score_first": 0.5
+    },
+    "AlphaBeta-2 vs AlphaBeta-3": {
+      "games": 100,
+      "wins": 50,
+      "losses": 0,
+      "draws": 50,
+      "score_first": 0.75
+    },
+    "AlphaBeta-2 vs DQN": {
+      "games": 100,
+      "wins": 100,
+      "losses": 0,
+      "draws": 0,
+      "score_first": 1.0
+    },
+    "AlphaBeta-3 vs DQN": {
+      "games": 100,
+      "wins": 100,
+      "losses": 0,
+      "draws": 0,
+      "score_first": 1.0
+    }
+  }
+}

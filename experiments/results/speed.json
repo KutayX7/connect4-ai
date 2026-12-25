@@ -1,0 +1,51 @@
+{
+  "Random": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 0.0010731832541447752,
+    "median_ms": 0.0009549985406920314
+  },
+  "DQN": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 0.022131816634403854,
+    "median_ms": 0.020990501070627943
+  },
+  "AlphaBeta-1": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 0.11436623281042557,
+    "median_ms": 0.11662600445561111
+  },
+  "AlphaBeta-2": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 0.34598939964780584,
+    "median_ms": 0.32779200046206824
+  },
+  "AlphaBeta-3": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 1.4372117663394117,
+    "median_ms": 1.2966034992132336
+  },
+  "AlphaBeta-4": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 4.394343500340862,
+    "median_ms": 3.0982650023361202
+  },
+  "AlphaBeta-5": {
+    "positions": 30,
+    "repeats": 2,
+    "calls": 60,
+    "mean_ms": 18.208068567037117,
+    "median_ms": 12.208997999550775
+  }
+}

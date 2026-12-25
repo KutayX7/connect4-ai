@@ -1,0 +1,2059 @@
+{
+  "run_id": "main",
+  "group": "main",
+  "variant": "full",
+  "seed": 42,
+  "episodes": 12000,
+  "overrides": {},
+  "eval_every": 250,
+  "eval_games": 100,
+  "config": {
+    "hidden_sizes": [
+      128,
+      128
+    ],
+    "learning_rate": 0.0005,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "replay_capacity": 100000,
+    "minimum_replay_size": 1000,
+    "target_update_every": 250,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay": 0.999,
+    "updates_per_step": 1,
+    "double_dqn": true,
+    "use_target_network": true,
+    "mirror_augmentation": true
+  },
+  "wall_time": 155.70991731400136,
+  "history": [
+    {
+      "type": "train",
+      "episode": 250,
+      "epsilon": 0.7787033741169904,
+      "blue_wins": 146,
+      "red_wins": 102,
+      "draws": 2,
+      "episodes_in_window": 250,
+      "avg_length": 20.8,
+      "avg_loss": 0.026920283449685768,
+      "gradient_steps_in_window": 4207,
+      "gradient_steps": 4207,
+      "replay_size": 5200,
+      "elapsed": 2.1128650460013887
+    },
+    {
+      "type": "eval",
+      "episode": 250,
+      "mean_score": 0.425,
+      "improved": true,
+      "best_episode": 250,
+      "best_score": 0.425,
+      "elapsed": 2.1972970770002576,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 85,
+          "losses": 15,
+          "draws": 0,
+          "score": 0.85
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 500,
+      "epsilon": 0.6063789448611848,
+      "blue_wins": 130,
+      "red_wins": 119,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 18.408,
+      "avg_loss": 0.018882555239508072,
+      "gradient_steps_in_window": 4602,
+      "gradient_steps": 8809,
+      "replay_size": 9802,
+      "elapsed": 5.398541009002656
+    },
+    {
+      "type": "eval",
+      "episode": 500,
+      "mean_score": 0.43,
+      "improved": true,
+      "best_episode": 500,
+      "best_score": 0.43,
+      "elapsed": 5.507686769997235,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 86,
+          "losses": 14,
+          "draws": 0,
+          "score": 0.86
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 750,
+      "epsilon": 0.47218933035690447,
+      "blue_wins": 140,
+      "red_wins": 110,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.184,
+      "avg_loss": 0.021594200857344398,
+      "gradient_steps_in_window": 4296,
+      "gradient_steps": 13105,
+      "replay_size": 14098,
+      "elapsed": 8.498403862999112
+    },
+    {
+      "type": "eval",
+      "episode": 750,
+      "mean_score": 0.435,
+      "improved": true,
+      "best_episode": 750,
+      "best_score": 0.435,
+      "elapsed": 8.622568186998251,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 87,
+          "losses": 13,
+          "draws": 0,
+          "score": 0.87
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 1000,
+      "epsilon": 0.3676954247709635,
+      "blue_wins": 143,
+      "red_wins": 107,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.58,
+      "avg_loss": 0.02306026294573175,
+      "gradient_steps_in_window": 4395,
+      "gradient_steps": 17500,
+      "replay_size": 18493,
+      "elapsed": 11.673567090998404
+    },
+    {
+      "type": "eval",
+      "episode": 1000,
+      "mean_score": 0.47,
+      "improved": true,
+      "best_episode": 1000,
+      "best_score": 0.47,
+      "elapsed": 11.814621878002072,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 94,
+          "losses": 6,
+          "draws": 0,
+          "score": 0.94
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 1250,
+      "epsilon": 0.28632566791652947,
+      "blue_wins": 145,
+      "red_wins": 105,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.484,
+      "avg_loss": 0.024324480960363902,
+      "gradient_steps_in_window": 4121,
+      "gradient_steps": 21621,
+      "replay_size": 22614,
+      "elapsed": 14.640737471003376
+    },
+    {
+      "type": "eval",
+      "episode": 1250,
+      "mean_score": 0.475,
+      "improved": true,
+      "best_episode": 1250,
+      "best_score": 0.475,
+      "elapsed": 14.767062630002329,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 95,
+          "losses": 5,
+          "draws": 0,
+          "score": 0.95
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 1500,
+      "epsilon": 0.22296276370290227,
+      "blue_wins": 149,
+      "red_wins": 101,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.572,
+      "avg_loss": 0.023605778224176394,
+      "gradient_steps_in_window": 4143,
+      "gradient_steps": 25764,
+      "replay_size": 26757,
+      "elapsed": 17.557984339997347
+    },
+    {
+      "type": "eval",
+      "episode": 1500,
+      "mean_score": 0.48,
+      "improved": true,
+      "best_episode": 1500,
+      "best_score": 0.48,
+      "elapsed": 17.70113648199913,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 96,
+          "losses": 4,
+          "draws": 0,
+          "score": 0.96
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 1750,
+      "epsilon": 0.17362185639789907,
+      "blue_wins": 158,
+      "red_wins": 92,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.96,
+      "avg_loss": 0.02357329564193211,
+      "gradient_steps_in_window": 4240,
+      "gradient_steps": 30004,
+      "replay_size": 30997,
+      "elapsed": 20.60762222899939
+    },
+    {
+      "type": "eval",
+      "episode": 1750,
+      "mean_score": 0.475,
+      "improved": false,
+      "best_episode": 1500,
+      "best_score": 0.48,
+      "elapsed": 20.73091987099906,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 95,
+          "losses": 5,
+          "draws": 0,
+          "score": 0.95
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 2000,
+      "epsilon": 0.1351999253974994,
+      "blue_wins": 146,
+      "red_wins": 103,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 18.256,
+      "avg_loss": 0.023793355347837608,
+      "gradient_steps_in_window": 4564,
+      "gradient_steps": 34568,
+      "replay_size": 35561,
+      "elapsed": 23.94812813900353
+    },
+    {
+      "type": "eval",
+      "episode": 2000,
+      "mean_score": 0.48,
+      "improved": false,
+      "best_episode": 1500,
+      "best_score": 0.48,
+      "elapsed": 24.111091844999464,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 96,
+          "losses": 4,
+          "draws": 0,
+          "score": 0.96
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 2250,
+      "epsilon": 0.10528063808739813,
+      "blue_wins": 153,
+      "red_wins": 97,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 18.348,
+      "avg_loss": 0.02291527637614517,
+      "gradient_steps_in_window": 4587,
+      "gradient_steps": 39155,
+      "replay_size": 40148,
+      "elapsed": 27.26601556099922
+    },
+    {
+      "type": "eval",
+      "episode": 2250,
+      "mean_score": 0.485,
+      "improved": true,
+      "best_episode": 2250,
+      "best_score": 0.485,
+      "elapsed": 27.39216249200399,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 2500,
+      "epsilon": 0.08198238810784661,
+      "blue_wins": 147,
+      "red_wins": 103,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.98,
+      "avg_loss": 0.022796075420870598,
+      "gradient_steps_in_window": 4495,
+      "gradient_steps": 43650,
+      "replay_size": 44643,
+      "elapsed": 30.468414713002858
+    },
+    {
+      "type": "eval",
+      "episode": 2500,
+      "mean_score": 0.74,
+      "improved": true,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 30.584428624002612,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 2750,
+      "epsilon": 0.06383996223774882,
+      "blue_wins": 127,
+      "red_wins": 123,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.188,
+      "avg_loss": 0.022573134831109724,
+      "gradient_steps_in_window": 4297,
+      "gradient_steps": 47947,
+      "replay_size": 48940,
+      "elapsed": 33.6166606600018
+    },
+    {
+      "type": "eval",
+      "episode": 2750,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 33.77912501699757,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 3000,
+      "epsilon": 0.05,
+      "blue_wins": 162,
+      "red_wins": 85,
+      "draws": 3,
+      "episodes_in_window": 250,
+      "avg_length": 18.232,
+      "avg_loss": 0.022874437161088283,
+      "gradient_steps_in_window": 4558,
+      "gradient_steps": 52505,
+      "replay_size": 53498,
+      "elapsed": 37.033444492000854
+    },
+    {
+      "type": "eval",
+      "episode": 3000,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 37.212745452998206,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 3250,
+      "epsilon": 0.05,
+      "blue_wins": 158,
+      "red_wins": 92,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.728,
+      "avg_loss": 0.022787977393825005,
+      "gradient_steps_in_window": 4432,
+      "gradient_steps": 56937,
+      "replay_size": 57930,
+      "elapsed": 40.5314813829973
+    },
+    {
+      "type": "eval",
+      "episode": 3250,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 40.68874393100123,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 3500,
+      "epsilon": 0.05,
+      "blue_wins": 169,
+      "red_wins": 80,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 18.46,
+      "avg_loss": 0.022272736804896838,
+      "gradient_steps_in_window": 4615,
+      "gradient_steps": 61552,
+      "replay_size": 62545,
+      "elapsed": 44.11456763000024
+    },
+    {
+      "type": "eval",
+      "episode": 3500,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 44.27946574600355,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 3750,
+      "epsilon": 0.05,
+      "blue_wins": 142,
+      "red_wins": 108,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 18.896,
+      "avg_loss": 0.022080429156597112,
+      "gradient_steps_in_window": 4724,
+      "gradient_steps": 66276,
+      "replay_size": 67269,
+      "elapsed": 47.74548359400069
+    },
+    {
+      "type": "eval",
+      "episode": 3750,
+      "mean_score": 0.475,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 47.890485798001464,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 95,
+          "losses": 5,
+          "draws": 0,
+          "score": 0.95
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 4000,
+      "epsilon": 0.05,
+      "blue_wins": 182,
+      "red_wins": 68,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 14.704,
+      "avg_loss": 0.022050922647852276,
+      "gradient_steps_in_window": 3676,
+      "gradient_steps": 69952,
+      "replay_size": 70945,
+      "elapsed": 50.496078953001415
+    },
+    {
+      "type": "eval",
+      "episode": 4000,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 50.601269222002884,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 4250,
+      "epsilon": 0.05,
+      "blue_wins": 174,
+      "red_wins": 76,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 18.68,
+      "avg_loss": 0.02197113619485124,
+      "gradient_steps_in_window": 4670,
+      "gradient_steps": 74622,
+      "replay_size": 75615,
+      "elapsed": 54.02054554600181
+    },
+    {
+      "type": "eval",
+      "episode": 4250,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 54.1639101519977,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 4500,
+      "epsilon": 0.05,
+      "blue_wins": 175,
+      "red_wins": 74,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 18.972,
+      "avg_loss": 0.021807579305780894,
+      "gradient_steps_in_window": 4743,
+      "gradient_steps": 79365,
+      "replay_size": 80358,
+      "elapsed": 57.581580906000454
+    },
+    {
+      "type": "eval",
+      "episode": 4500,
+      "mean_score": 0.74,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 57.70057541300048,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 4750,
+      "epsilon": 0.05,
+      "blue_wins": 159,
+      "red_wins": 90,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 18.996,
+      "avg_loss": 0.021968770172418727,
+      "gradient_steps_in_window": 4749,
+      "gradient_steps": 84114,
+      "replay_size": 85107,
+      "elapsed": 61.14624421999906
+    },
+    {
+      "type": "eval",
+      "episode": 4750,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 61.269499424997775,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 5000,
+      "epsilon": 0.05,
+      "blue_wins": 163,
+      "red_wins": 87,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 15.636,
+      "avg_loss": 0.022030808761559596,
+      "gradient_steps_in_window": 3909,
+      "gradient_steps": 88023,
+      "replay_size": 89016,
+      "elapsed": 64.0246834540012
+    },
+    {
+      "type": "eval",
+      "episode": 5000,
+      "mean_score": 0.5,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 64.13917886499985,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 100,
+          "losses": 0,
+          "draws": 0,
+          "score": 1.0
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 5250,
+      "epsilon": 0.05,
+      "blue_wins": 155,
+      "red_wins": 95,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 15.388,
+      "avg_loss": 0.021432847438599457,
+      "gradient_steps_in_window": 3847,
+      "gradient_steps": 91870,
+      "replay_size": 92863,
+      "elapsed": 66.84866506900289
+    },
+    {
+      "type": "eval",
+      "episode": 5250,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 66.946628538004,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 5500,
+      "epsilon": 0.05,
+      "blue_wins": 164,
+      "red_wins": 86,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 15.16,
+      "avg_loss": 0.021297881622752052,
+      "gradient_steps_in_window": 3790,
+      "gradient_steps": 95660,
+      "replay_size": 96653,
+      "elapsed": 69.53638672600209
+    },
+    {
+      "type": "eval",
+      "episode": 5500,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 69.66662864699902,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 5750,
+      "epsilon": 0.05,
+      "blue_wins": 148,
+      "red_wins": 102,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.2,
+      "avg_loss": 0.02169721896679681,
+      "gradient_steps_in_window": 4050,
+      "gradient_steps": 99710,
+      "replay_size": 100000,
+      "elapsed": 72.53677973800222
+    },
+    {
+      "type": "eval",
+      "episode": 5750,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 72.62507465799717,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 6000,
+      "epsilon": 0.05,
+      "blue_wins": 157,
+      "red_wins": 93,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.124,
+      "avg_loss": 0.02155590368966909,
+      "gradient_steps_in_window": 4281,
+      "gradient_steps": 103991,
+      "replay_size": 100000,
+      "elapsed": 75.60142068099958
+    },
+    {
+      "type": "eval",
+      "episode": 6000,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 75.73369896700024,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 6250,
+      "epsilon": 0.05,
+      "blue_wins": 149,
+      "red_wins": 101,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.476,
+      "avg_loss": 0.02129194589127533,
+      "gradient_steps_in_window": 4369,
+      "gradient_steps": 108360,
+      "replay_size": 100000,
+      "elapsed": 78.81347868800367
+    },
+    {
+      "type": "eval",
+      "episode": 6250,
+      "mean_score": 0.5,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 79.01371183800075,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 100,
+          "losses": 0,
+          "draws": 0,
+          "score": 1.0
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 6500,
+      "epsilon": 0.05,
+      "blue_wins": 151,
+      "red_wins": 97,
+      "draws": 2,
+      "episodes_in_window": 250,
+      "avg_length": 18.132,
+      "avg_loss": 0.021526205893782638,
+      "gradient_steps_in_window": 4533,
+      "gradient_steps": 112893,
+      "replay_size": 100000,
+      "elapsed": 82.18021247599972
+    },
+    {
+      "type": "eval",
+      "episode": 6500,
+      "mean_score": 0.48,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 82.31112766500155,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 96,
+          "losses": 4,
+          "draws": 0,
+          "score": 0.96
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 6750,
+      "epsilon": 0.05,
+      "blue_wins": 178,
+      "red_wins": 72,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.624,
+      "avg_loss": 0.020420063654496872,
+      "gradient_steps_in_window": 4406,
+      "gradient_steps": 117299,
+      "replay_size": 100000,
+      "elapsed": 85.37092734900216
+    },
+    {
+      "type": "eval",
+      "episode": 6750,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 85.52907618899917,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 7000,
+      "epsilon": 0.05,
+      "blue_wins": 168,
+      "red_wins": 82,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 19.256,
+      "avg_loss": 0.020660194544927197,
+      "gradient_steps_in_window": 4814,
+      "gradient_steps": 122113,
+      "replay_size": 100000,
+      "elapsed": 88.81384336599876
+    },
+    {
+      "type": "eval",
+      "episode": 7000,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 88.9777781130033,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 7250,
+      "epsilon": 0.05,
+      "blue_wins": 159,
+      "red_wins": 90,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 17.684,
+      "avg_loss": 0.020139038616861307,
+      "gradient_steps_in_window": 4421,
+      "gradient_steps": 126534,
+      "replay_size": 100000,
+      "elapsed": 92.09817406500224
+    },
+    {
+      "type": "eval",
+      "episode": 7250,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 92.25105398499727,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 7500,
+      "epsilon": 0.05,
+      "blue_wins": 192,
+      "red_wins": 58,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.568,
+      "avg_loss": 0.01978845540211522,
+      "gradient_steps_in_window": 4142,
+      "gradient_steps": 130676,
+      "replay_size": 100000,
+      "elapsed": 95.15649817899975
+    },
+    {
+      "type": "eval",
+      "episode": 7500,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 95.28460453399748,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 7750,
+      "epsilon": 0.05,
+      "blue_wins": 182,
+      "red_wins": 68,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 16.272,
+      "avg_loss": 0.01997254572986399,
+      "gradient_steps_in_window": 4068,
+      "gradient_steps": 134744,
+      "replay_size": 100000,
+      "elapsed": 98.10183478399995
+    },
+    {
+      "type": "eval",
+      "episode": 7750,
+      "mean_score": 0.73,
+      "improved": false,
+      "best_episode": 2500,
+      "best_score": 0.74,
+      "elapsed": 98.28916867200314,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 96,
+          "losses": 4,
+          "draws": 0,
+          "score": 0.96
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 8000,
+      "epsilon": 0.05,
+      "blue_wins": 105,
+      "red_wins": 143,
+      "draws": 2,
+      "episodes_in_window": 250,
+      "avg_length": 17.956,
+      "avg_loss": 0.02000941313805478,
+      "gradient_steps_in_window": 4489,
+      "gradient_steps": 139233,
+      "replay_size": 100000,
+      "elapsed": 101.38959323400195
+    },
+    {
+      "type": "eval",
+      "episode": 8000,
+      "mean_score": 0.75,
+      "improved": true,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 101.54500839299726,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 100,
+          "losses": 0,
+          "draws": 0,
+          "score": 1.0
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 8250,
+      "epsilon": 0.05,
+      "blue_wins": 143,
+      "red_wins": 106,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 19.956,
+      "avg_loss": 0.019760600480107835,
+      "gradient_steps_in_window": 4989,
+      "gradient_steps": 144222,
+      "replay_size": 100000,
+      "elapsed": 105.10053439700278
+    },
+    {
+      "type": "eval",
+      "episode": 8250,
+      "mean_score": 0.745,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 105.25414378599817,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 8500,
+      "epsilon": 0.05,
+      "blue_wins": 145,
+      "red_wins": 103,
+      "draws": 2,
+      "episodes_in_window": 250,
+      "avg_length": 20.948,
+      "avg_loss": 0.019328328587034073,
+      "gradient_steps_in_window": 5237,
+      "gradient_steps": 149459,
+      "replay_size": 100000,
+      "elapsed": 108.83648891899793
+    },
+    {
+      "type": "eval",
+      "episode": 8500,
+      "mean_score": 0.5,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 108.97266172899981,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 100,
+          "losses": 0,
+          "draws": 0,
+          "score": 1.0
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 8750,
+      "epsilon": 0.05,
+      "blue_wins": 165,
+      "red_wins": 85,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 19.82,
+      "avg_loss": 0.01903384097623446,
+      "gradient_steps_in_window": 4955,
+      "gradient_steps": 154414,
+      "replay_size": 100000,
+      "elapsed": 112.32604046400229
+    },
+    {
+      "type": "eval",
+      "episode": 8750,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 112.44594510200113,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 9000,
+      "epsilon": 0.05,
+      "blue_wins": 162,
+      "red_wins": 87,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 20.6,
+      "avg_loss": 0.01859681551290441,
+      "gradient_steps_in_window": 5150,
+      "gradient_steps": 159564,
+      "replay_size": 100000,
+      "elapsed": 115.9091646779998
+    },
+    {
+      "type": "eval",
+      "episode": 9000,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 116.09892611899704,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 9250,
+      "epsilon": 0.05,
+      "blue_wins": 147,
+      "red_wins": 103,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 20.188,
+      "avg_loss": 0.018677847576166157,
+      "gradient_steps_in_window": 5047,
+      "gradient_steps": 164611,
+      "replay_size": 100000,
+      "elapsed": 119.4839404680024
+    },
+    {
+      "type": "eval",
+      "episode": 9250,
+      "mean_score": 0.46,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 119.62810866100335,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 92,
+          "losses": 8,
+          "draws": 0,
+          "score": 0.92
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 9500,
+      "epsilon": 0.05,
+      "blue_wins": 148,
+      "red_wins": 102,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 20.088,
+      "avg_loss": 0.018841782432208628,
+      "gradient_steps_in_window": 5022,
+      "gradient_steps": 169633,
+      "replay_size": 100000,
+      "elapsed": 123.0200208890019
+    },
+    {
+      "type": "eval",
+      "episode": 9500,
+      "mean_score": 0.745,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 123.15428860099928,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 9750,
+      "epsilon": 0.05,
+      "blue_wins": 129,
+      "red_wins": 121,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 20.54,
+      "avg_loss": 0.0184590560505611,
+      "gradient_steps_in_window": 5135,
+      "gradient_steps": 174768,
+      "replay_size": 100000,
+      "elapsed": 126.626653815998
+    },
+    {
+      "type": "eval",
+      "episode": 9750,
+      "mean_score": 0.745,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 126.76680033699813,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 10000,
+      "epsilon": 0.05,
+      "blue_wins": 161,
+      "red_wins": 89,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 19.284,
+      "avg_loss": 0.018024852992458706,
+      "gradient_steps_in_window": 4821,
+      "gradient_steps": 179589,
+      "replay_size": 100000,
+      "elapsed": 129.9924495189989
+    },
+    {
+      "type": "eval",
+      "episode": 10000,
+      "mean_score": 0.49,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 130.11579119400267,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 98,
+          "losses": 2,
+          "draws": 0,
+          "score": 0.98
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 10250,
+      "epsilon": 0.05,
+      "blue_wins": 142,
+      "red_wins": 107,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 20.4,
+      "avg_loss": 0.017896868493727538,
+      "gradient_steps_in_window": 5100,
+      "gradient_steps": 184689,
+      "replay_size": 100000,
+      "elapsed": 133.43532251699799
+    },
+    {
+      "type": "eval",
+      "episode": 10250,
+      "mean_score": 0.5,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 133.59871065799962,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 100,
+          "losses": 0,
+          "draws": 0,
+          "score": 1.0
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 10500,
+      "epsilon": 0.05,
+      "blue_wins": 137,
+      "red_wins": 113,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 19.204,
+      "avg_loss": 0.017694532593799116,
+      "gradient_steps_in_window": 4801,
+      "gradient_steps": 189490,
+      "replay_size": 100000,
+      "elapsed": 136.64844904599886
+    },
+    {
+      "type": "eval",
+      "episode": 10500,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 136.78811237600166,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 10750,
+      "epsilon": 0.05,
+      "blue_wins": 164,
+      "red_wins": 86,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 17.648,
+      "avg_loss": 0.017890718907830477,
+      "gradient_steps_in_window": 4412,
+      "gradient_steps": 193902,
+      "replay_size": 100000,
+      "elapsed": 139.58646587099793
+    },
+    {
+      "type": "eval",
+      "episode": 10750,
+      "mean_score": 0.495,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 139.72975808499905,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 99,
+          "losses": 1,
+          "draws": 0,
+          "score": 0.99
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 11000,
+      "epsilon": 0.05,
+      "blue_wins": 171,
+      "red_wins": 79,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 18.78,
+      "avg_loss": 0.018602738737230833,
+      "gradient_steps_in_window": 4695,
+      "gradient_steps": 198597,
+      "replay_size": 100000,
+      "elapsed": 142.7325592030029
+    },
+    {
+      "type": "eval",
+      "episode": 11000,
+      "mean_score": 0.735,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 142.84876905599958,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 11250,
+      "epsilon": 0.05,
+      "blue_wins": 110,
+      "red_wins": 140,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 19.864,
+      "avg_loss": 0.018501577628802685,
+      "gradient_steps_in_window": 4966,
+      "gradient_steps": 203563,
+      "replay_size": 100000,
+      "elapsed": 146.01694270000007
+    },
+    {
+      "type": "eval",
+      "episode": 11250,
+      "mean_score": 0.73,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 146.1326547600038,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 96,
+          "losses": 4,
+          "draws": 0,
+          "score": 0.96
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 11500,
+      "epsilon": 0.05,
+      "blue_wins": 94,
+      "red_wins": 155,
+      "draws": 1,
+      "episodes_in_window": 250,
+      "avg_length": 17.592,
+      "avg_loss": 0.01911307132255291,
+      "gradient_steps_in_window": 4398,
+      "gradient_steps": 207961,
+      "replay_size": 100000,
+      "elapsed": 148.93126940100046
+    },
+    {
+      "type": "eval",
+      "episode": 11500,
+      "mean_score": 0.485,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 149.0717087890007,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 0,
+          "losses": 100,
+          "draws": 0,
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 11750,
+      "epsilon": 0.05,
+      "blue_wins": 125,
+      "red_wins": 125,
+      "draws": 0,
+      "episodes_in_window": 250,
+      "avg_length": 18.972,
+      "avg_loss": 0.019554121696062098,
+      "gradient_steps_in_window": 4743,
+      "gradient_steps": 212704,
+      "replay_size": 100000,
+      "elapsed": 152.08547560599982
+    },
+    {
+      "type": "eval",
+      "episode": 11750,
+      "mean_score": 0.735,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 152.21724240000185,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 97,
+          "losses": 3,
+          "draws": 0,
+          "score": 0.97
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "train",
+      "episode": 12000,
+      "epsilon": 0.05,
+      "blue_wins": 147,
+      "red_wins": 101,
+      "draws": 2,
+      "episodes_in_window": 250,
+      "avg_length": 21.084,
+      "avg_loss": 0.01915522438368517,
+      "gradient_steps_in_window": 5271,
+      "gradient_steps": 217975,
+      "replay_size": 100000,
+      "elapsed": 155.59575905399834
+    },
+    {
+      "type": "eval",
+      "episode": 12000,
+      "mean_score": 0.725,
+      "improved": false,
+      "best_episode": 8000,
+      "best_score": 0.75,
+      "elapsed": 155.70426700000098,
+      "results": [
+        {
+          "opponent": "random",
+          "games": 100,
+          "wins": 95,
+          "losses": 5,
+          "draws": 0,
+          "score": 0.95
+        },
+        {
+          "opponent": "minimax:1",
+          "games": 100,
+          "wins": 50,
+          "losses": 50,
+          "draws": 0,
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "type": "done",
+      "episodes": 12000,
+      "elapsed": 155.70426957000018,
+      "gradient_steps": 217975,
+      "replay_size": 100000,
+      "restored_best": true,
+      "best_episode": 8000,
+      "best_score": 0.75
+    }
+  ],
+  "model_path": "experiments/models/main_best.npz"
+}

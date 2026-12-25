@@ -1,0 +1,184 @@
+{
+  "leaderboard": {
+    "main_best": [
+      {
+        "opponent": "random",
+        "games": 200,
+        "wins": 196,
+        "losses": 4,
+        "draws": 0,
+        "score": 0.98,
+        "ci95": [
+          0.9605969899242411,
+          0.9994030100757588
+        ]
+      },
+      {
+        "opponent": "minimax:1",
+        "games": 200,
+        "wins": 100,
+        "losses": 100,
+        "draws": 0,
+        "score": 0.5,
+        "ci95": [
+          0.4307035354437183,
+          0.5692964645562817
+        ]
+      },
+      {
+        "opponent": "minimax:2",
+        "games": 200,
+        "wins": 0,
+        "losses": 200,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "opponent": "minimax:3",
+        "games": 200,
+        "wins": 0,
+        "losses": 200,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "main_final": [
+      {
+        "opponent": "random",
+        "games": 200,
+        "wins": 199,
+        "losses": 1,
+        "draws": 0,
+        "score": 0.995,
+        "ci95": [
+          0.9852245307018026,
+          1.0
+        ]
+      },
+      {
+        "opponent": "minimax:1",
+        "games": 200,
+        "wins": 100,
+        "losses": 100,
+        "draws": 0,
+        "score": 0.5,
+        "ci95": [
+          0.4307035354437183,
+          0.5692964645562817
+        ]
+      },
+      {
+        "opponent": "minimax:2",
+        "games": 200,
+        "wins": 0,
+        "losses": 200,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "opponent": "minimax:3",
+        "games": 200,
+        "wins": 0,
+        "losses": 200,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "stages": {
+    "early (episode 500)": [
+      {
+        "opponent": "random",
+        "games": 100,
+        "wins": 91,
+        "losses": 9,
+        "draws": 0,
+        "score": 0.91,
+        "ci95": [
+          0.8539083749566836,
+          0.9660916250433165
+        ]
+      },
+      {
+        "opponent": "minimax:1",
+        "games": 100,
+        "wins": 0,
+        "losses": 100,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "middle (episode 3000)": [
+      {
+        "opponent": "random",
+        "games": 100,
+        "wins": 96,
+        "losses": 4,
+        "draws": 0,
+        "score": 0.96,
+        "ci95": [
+          0.9215920008331597,
+          0.9984079991668402
+        ]
+      },
+      {
+        "opponent": "minimax:1",
+        "games": 100,
+        "wins": 0,
+        "losses": 100,
+        "draws": 0,
+        "score": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "final (best checkpoint)": [
+      {
+        "opponent": "random",
+        "games": 100,
+        "wins": 99,
+        "losses": 1,
+        "draws": 0,
+        "score": 0.99,
+        "ci95": [
+          0.9704982462327102,
+          1.0
+        ]
+      },
+      {
+        "opponent": "minimax:1",
+        "games": 100,
+        "wins": 50,
+        "losses": 50,
+        "draws": 0,
+        "score": 0.5,
+        "ci95": [
+          0.402,
+          0.598
+        ]
+      }
+    ]
+  }
+}
