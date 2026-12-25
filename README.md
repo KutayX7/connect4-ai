@@ -27,7 +27,7 @@ pipeline that produces all figures and demo videos in this report.
 
 - The board has **7 columns and 6 rows**; **Blue moves first**, then players
   alternate.
-- A move chooses a column $a \in \{0,\dots,6\}$ and drops a piece into the
+- A move chooses a column $a \in \lbrace 0,\dots,6 \rbrace$ and drops a piece into the
   lowest empty cell of that column.
 - A player wins with **four of their pieces in a row** horizontally,
   vertically, or diagonally. If the board fills without a winner, the game is
@@ -58,7 +58,7 @@ $$
 The observation is the flattened vector
 
 $$
-x(s) = \bigl(x_{0,0}(s), x_{0,1}(s), \dots, x_{6,5}(s)\bigr) \in \{-1,0,1\}^{42}.
+x(s) = (x_{0,0}(s), x_{0,1}(s), \dots, x_{6,5}(s)) \in \lbrace -1,0,1 \rbrace^{42}.
 $$
 
 This encoding has two important properties:
@@ -73,7 +73,7 @@ This encoding has two important properties:
 The legal actions in state $s$ are the non-full columns:
 
 $$
-A_{\mathrm{legal}}(s) = \{\,a \in \{0,\dots,6\} : \text{column }a\text{ is not full}\,\}.
+A_{\mathrm{legal}}(s) = \lbrace a \in \lbrace 0,\dots,6 \rbrace : \text{column } a \text{ is not full} \rbrace.
 $$
 
 During acting and evaluation, the agent masks all other actions.
@@ -84,9 +84,9 @@ The agent should learn a policy $\pi(a \mid s)$ that maximises the expected
 discounted return in this two-player zero-sum game:
 
 $$
-G = \mathbb{E}_{\pi}\!\left[\sum_{t=0}^{T-1} \gamma^{t} r_t\right],
+G = \mathbb{E}_{\pi}\left[\sum_{t=0}^{T-1} \gamma^{t} r_t\right],
 \qquad
-\pi^{*}(s) \in \arg\max_{a \in A_{\mathrm{legal}}(s)} Q^{*}(s,a),
+\pi^{\ast}(s) \in \arg\max_{a \in A_{\mathrm{legal}}(s)} Q^{\ast}(s,a),
 $$
 
 where $T \le 42$ is the game length, $\gamma = 0.99$ is the discount factor,
@@ -108,8 +108,8 @@ input dimension 42 and one output per column:
 
 $$
 \begin{aligned}
-h^{(1)} &= \operatorname{ReLU}\!\left(W^{(1)} x(s) + b^{(1)}\right),\\
-h^{(2)} &= \operatorname{ReLU}\!\left(W^{(2)} h^{(1)} + b^{(2)}\right),\\
+h^{(1)} &= \text{ReLU}\left(W^{(1)} x(s) + b^{(1)}\right),\\
+h^{(2)} &= \text{ReLU}\left(W^{(2)} h^{(1)} + b^{(2)}\right),\\
 Q_{\theta}(s) &= W^{(3)} h^{(2)} + b^{(3)} \in \mathbb{R}^{7}.
 \end{aligned}
 $$
@@ -133,7 +133,7 @@ transition
 
 $$
 (s_t,\ a_t,\ r_t,\ s_{t+1},\ d_t),
-\qquad d_t \in \{0,1\},
+\qquad d_t \in \lbrace 0,1 \rbrace,
 $$
 
 where $s_t$ is encoded from the mover's perspective, $s_{t+1}$ is encoded
@@ -148,12 +148,12 @@ network. Because $s_{t+1}$ is seen from the opponent's perspective, its
 value enters our target with a **minus sign**:
 
 $$
-a^{\star}_{t+1} = \arg\max_{a' \in A_{\mathrm{legal}}(s_{t+1})}
+a^{\ast}_{t+1} = \arg\max_{a' \in A_{\mathrm{legal}}(s_{t+1})}
 Q_{\theta}(s_{t+1}, a'),
 $$
 
 $$
-y_t = r_t - \gamma (1-d_t)\, Q_{\theta^{-}}\!\left(s_{t+1}, a^{\star}_{t+1}\right).
+y_t = r_t - \gamma (1-d_t)\, Q_{\theta^{-}}\left(s_{t+1}, a^{\ast}_{t+1}\right).
 $$
 
 For terminal transitions ($d_t = 1$) the target is simply $y_t = r_t$.
@@ -176,15 +176,15 @@ errors $e_i = y_i - Q_{\theta}(s_i, a_i)$:
 $$
 \ell_{\delta}(e) =
 \begin{cases}
-\tfrac{1}{2} e^{2}, & |e| \le \delta,\\[2pt]
-\delta\bigl(|e| - \tfrac{1}{2}\delta\bigr), & |e| > \delta,
+\frac{1}{2} e^{2}, & |e| \le \delta,\[2pt]
+\delta(|e| - \frac{1}{2}\delta), & |e| > \delta,
 \end{cases}
 \qquad \delta = 1,
 $$
 
 $$
 L(\theta) = \frac{1}{B} \sum_{i=1}^{B}
-\ell_{\delta}\!\left(y_i - Q_{\theta}(s_i, a_i)\right).
+\ell_{\delta}\left(y_i - Q_{\theta}(s_i, a_i)\right).
 $$
 
 Gradients are clipped by global $L_2$ norm at 10, then applied with Adam
@@ -254,7 +254,7 @@ bootstrap target. If the opponent wins on their next move, their terminal
 transition receives target $+1$, so from our preceding state the target is
 
 $$
-y_t = 0 - \gamma \, Q_{\theta^{-}}(s_{t+1}, a^{\star}_{t+1}) \approx -\gamma \cdot 1,
+y_t = 0 - \gamma \, Q_{\theta^{-}}(s_{t+1}, a^{\ast}_{t+1}) \approx -\gamma \cdot 1,
 $$
 
 which pushes the Q-value of the losing move negative. A draw gives
@@ -305,7 +305,7 @@ where the greedy branch breaks exact ties centre-first. The exploration rate
 is decayed once per episode:
 
 $$
-\varepsilon_k = \max\!\left(\varepsilon_{\min},\ \varepsilon_0\, d^{k}\right),
+\varepsilon_k = \max\left(\varepsilon_{\min},\ \varepsilon_0\, d^{k}\right),
 \qquad
 \varepsilon_0 = 1.0,\quad
 \varepsilon_{\min} = 0.05,\quad
@@ -324,7 +324,7 @@ $$
 
   Initially almost every move is random, which fills the replay buffer with
   diverse board states. As the network learns, the greedy share increases.
-- **Later episodes ($k \gtrsim 3000$):** the policy keeps a constant $5\%$
+- **Later episodes ($k \gtrsim 3000$):** the policy keeps a constant 5%
   exploration floor. This preserves some state-space coverage, prevents the
   self-play data distribution from becoming completely stale, and keeps the
   replay buffer from collapsing onto a single deterministic line.
@@ -332,7 +332,7 @@ $$
   and deterministically. Because self-play uses exploration while evaluation
   does not, the training curves show the quality of the greedy policy
   extracted from an exploring learner.
-- **Ablation of schedules:** we compare $d \in \{0.999, 0.995, 0.990\}$,
+- **Ablation of schedules:** we compare $d \in \lbrace 0.999, 0.995, 0.990 \rbrace$,
   which reach the $0.05$ floor after roughly 2994, 598, and 298 episodes
   respectively (Figure 3). Faster decay commits to greedy play earlier;
   slower decay keeps collecting diverse experience for longer. In our runs
@@ -363,8 +363,8 @@ Confidence intervals in Section 6 are normal-approximation 95% intervals
 treating games as independent. Note that the alpha-beta agent is
 deterministic (with a centre-first tie break), so against a deterministic
 opponent an even number of alternating-colour games can yield only paired
-outcomes ($0\%$, $50\%$, or $100\%$ for 100 games); this explains the
-sawtooth $0\%/50\%$ spikes against `minimax:1` in the learning curves.
+outcomes (0%, 50%, or 100% for 100 games); this explains the
+sawtooth 0%/50% spikes against `minimax:1` in the learning curves.
 
 **Main run.** The main DQN was trained for $12{,}000$ self-play episodes with
 the default configuration: $128$–$128$ MLP, learning rate $5\times 10^{-4}$,
@@ -582,7 +582,7 @@ crossed later (by the final selected snapshot).
 - **Small-sample caveat:** ablations use two seeds and 6,000-episode
   evaluations with 100 games per checkpoint. Against deterministic
   alpha-beta opponents, scores are discrete (0/50/100% for even game counts),
-  so the $0\% \leftrightarrow 50\%$ jumps are expected and do not indicate
+  so the 0% ↔ 50% jumps are expected and do not indicate
   smooth gradual improvement. More seeds and more frequent independent
   evaluations would be needed to rank ablations conclusively.
 - **Possible improvements:** larger networks or more training, n-step
